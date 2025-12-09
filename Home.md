@@ -1,4 +1,4 @@
-#Welcome to the GhostCraft Wiki!
+# Welcome to the GhostCraft Wiki!
 
 <em>Recreated by FancyPotatOS</em>
 
