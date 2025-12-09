@@ -4,15 +4,15 @@ There are currently 7 classes for the survivors. To change your class, right-cli
 
 This class is the default.
 
-### Armor
+### _Armor_
 
 - Light Blue Leather Armor, with no helmet (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
-### Abilities
+### _Abilities_
 
 - Fall damage immunity
 
-### Items
+### _Items_
 
 - Wooden Sword (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png">)
 - Power IV Bow (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"> &rarr; <img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png">)
@@ -30,11 +30,11 @@ This class is the default.
 
 ## Hunter
 
-### Armor
+### _Armor_
 
 - Diamond Helmet with Golden Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
-### Items
+### _Items_
 
 - Netherite Pickaxe (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png">)
 - Tracking Compass
@@ -54,11 +54,11 @@ This class is the default.
 
 ## ShotBow
 
-### Armor
+### _Armor_
 
 - Black Leather Chestplate and Leggings with Diamond Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
-### Items
+### _Items_
 
 - Stone Shovel (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png">)
 - ShotBow (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png">)
@@ -69,10 +69,15 @@ This class is the default.
 
 ## Solider
 
-### Armor
+### _Armor_
+
 - Iron Helmet and Chainmail Chestplate (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_armor.png">)
 
-### Items
+### _Abilities_
+
+- Immune to Grenade damage
+
+### _Items_
 
 - Golden Sword (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png">)
 - 3 Grenades (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"> &rarr; <img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png">)
@@ -88,10 +93,10 @@ This class is the default.
 
 ## Support
 
-### Armor
+### _Armor_
 - Chainmail Helmet, Red Leather Chestplate and Leggings, and Chainmail Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
-### Items
+### _Items_
 
 - Stone Sword (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_heart.png">)
 - 3 Splash Potions of Healing
@@ -117,10 +122,11 @@ This class is the default.
 
 ## Machine Bow
 
-### Armor
+### _Armor_
+
 - Blue Leather Chestplate and Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
-### Items
+### _Items_
 
 - Stone Hoe (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/half_heart.png">)
 - Machine Bow
@@ -132,10 +138,11 @@ This class is the default.
 
 ## Mauler
 
-### Armor
+### _Armor_
+
 - No armor
 
-### Items
+### _Items_
 
 - Mace
   - Does no damage on the ground but still does knockback
