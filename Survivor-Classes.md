@@ -1,3 +1,5 @@
+The Survivor's goal is to kill the Ghost, or survive until the timer ends.
+
 There are currently 7 classes for the survivors. To change your class, right-click with the diamond sword in your hand in the lobby.
 
 ## Archer
