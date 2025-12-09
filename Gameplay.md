@@ -2,7 +2,7 @@
 
 Each round lasts 5 minutes, however when a Ghost kills a Survivor, the timer is set to be _at least_ 1 minute
 
-There are multiple spawn locations for both teams, in which the players will be teleported to a random one at the start of the game
+There are multiple spawn locations for both teams. Everybody will be teleported to a random one at the start of the game
 
 Once the timer goes to 1 minute, the Ghost is given a compass that points to Survivors!
 
