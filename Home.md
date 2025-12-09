@@ -1,3 +1,4 @@
+#Welcome to the GhostCraft Wiki!
 
 <em>Recreated by FancyPotatOS</em>
 
