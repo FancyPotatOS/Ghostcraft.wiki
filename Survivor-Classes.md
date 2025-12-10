@@ -34,7 +34,7 @@ This class is the default.
 
 ### _Armor_
 
-- Diamond Helmet with Golden Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
+- Diamond Helmet with Golden Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
 ### _Items_
 
@@ -42,7 +42,7 @@ This class is the default.
 - Tracking Compass
   - Points in the direction of the ghost
   - Right-click to update
-- Flare
+- 8 Flares
   - Looks like a torch
   - Throw to light up the ghost
   - When it lands, any Ghosts within 5 blocks will glow for 3 seconds
@@ -51,6 +51,7 @@ This class is the default.
   - Hitting a block will lay a trap
     - When a Survivor steps on a trap, it will make a deep piston sound with a particle effect
     - When a Ghost steps on a trap, it will make a very loud noise and poison the ghost for 8 seconds!
+  - Has 5 uses
 
 
 
@@ -58,7 +59,7 @@ This class is the default.
 
 ### _Armor_
 
-- Black Leather Chestplate and Leggings with Diamond Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png"><img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
+- Black Leather Chestplate and Leggings with Diamond Boots (<img src="https://github.com/FancyPotatOS/Ghostcraft/blob/master/wiki/images/full_armor.png">)
 
 ### _Items_
 
@@ -118,7 +119,7 @@ This class is the default.
   - _2 Invisibility Dust Crates_
   - _16 Arrow Crates_
   - _16 Machine Bow Arrow Crates_
-  - _3 Flare Crates_
+  - _4 Flare Crates_
 
 
 
